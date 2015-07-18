@@ -5,5 +5,6 @@
 * Provide package both for npm (CommonJS) and bower
 * Publish the plugin on npm
 * Publish the plugin on bower (make sure to register the package with the naming above)
+* Agree on being added to the contributors team for attending issues on plugin usage, PRs and maintenance.
 
 Please check out the [Google Analytics plugin](https://github.com/angulartics/angulartics-google-analytics) to see a reference implementation.
